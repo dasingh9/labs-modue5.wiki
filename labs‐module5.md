@@ -5,7 +5,8 @@
 ![Game Model](https://github.com/dasingh9/labs-modue5/blob/main/game-model.png?raw=true)
 ## 1. Backend Requirements:
 
-### 1.1 - Implement the following REST endpoints in Node.js and Express.js:
+### 1.1 - Create api-docs using Swagger for the following REST endpoints and Implement these REST endpoints in Node.js and Express.js.
+> Note: You will first create your swagger file and then you will start implementing those endpoints. Swagger helps you document your API requirements so everyone in your team is on the same page. This also helps you test your endpoints.
 
 1. `GET /api/games` : This endpoint should return a list of all games in the game-store.
 
@@ -23,15 +24,16 @@
 
 1. `DELETE /api/games/:id` : This endpoint should delete a specific game.
 
-
 ### 1.2 - Instructions for Backend API:
 
 * Set up a new Node.js project for your backend API application and install the necessary dependencies, including Express.js.
 
-* Create a server.js file to define the Express server, and register the relevant middlewares as you start work to create your routes.
+* Create a server.js file to define the Express server, and register the relevant middlewares.
+
+* Setup your swagger.json file with all the required endpoints/specifications and access it in your browser using `http://localhost:3000/api-docs` to see all the endpoints before you start implementing any endpoints.
 
 * Implement the REST API endpoints mentioned above (Use the MVC pattern), including the necessary routes, controller(s), model(s), and data storage (e.g. Use an array for data storage for now).
- * Hint: You can create a GamesRepository class that has an games array as a data member and allows to get and add elements to this games array.
+ > * Hint: You can create a GamesRepository class that has a games array as a data member and allows to get and add elements to this games array.
 
 ## 2. Frontend Requirements:
 ### 2.1 - Create a frontend interface using HTML, CSS, JavaScript and Bootstrap to consume the APIs. The frontend should have the following functionality:
