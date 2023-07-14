@@ -49,10 +49,13 @@
 * Create an `index.html` file to build the frontend interface.
 * Use CSS, Bootstrap to style the page and make it visually appealing.
 > * Write a separate stylesheet e.g. `games-catalogue.css` if you are writing any custom css for your games catalogue.
-
 * Write JavaScript code in a separate files e.g.
 >  * `games-ui-script.js` to manipulate DOM to  display the retrieved data and interact with the user
 >  * `games-client.js` to handle API requests. Create a javascript class (e.g. GamesService) and write seperate methods in that class to make API calls as per the frontend data requirements.
+
+
+### 2.3 - Sample Frontend design:
+![Sample Frontend design and filters](https://raw.githubusercontent.com/dasingh9/labs-modue5/main/sample-front-end-design.png)
 
 ## 3. Instructions for Testing:
 Test the application by running the backend server and accessing the frontend interface through a web browser. Verify that the API endpoints work correctly and the frontend interface can consume the data and perform the desired actions.
