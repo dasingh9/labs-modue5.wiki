@@ -1,9 +1,8 @@
 # Games Catalogue
 
 ### You are tasked with creating a REST API using Node.js and Express.js for a games catalogue application. The API should have various endpoints to perform CRUD operations on games list. Additionally, you need to create a frontend interface using HTML, CSS, JavaScript, and Bootstrap to consume these APIs.
-
-***
-
+## [Game Model](https://github.com/dasingh9/labs-modue5/blob/main/game-model.json)
+![Game Model](https://github.com/dasingh9/labs-modue5/blob/main/game-model.png?raw=true)
 ## 1. Backend Requirements:
 
 ### 1.1 - Implement the following REST endpoints in Node.js and Express.js:
