@@ -27,6 +27,10 @@
 ### 1.2 - Instructions for Backend API:
 
 * Set up a new Node.js project for your backend API application and install the necessary dependencies, including Express.js.
+*  `npm i express`
+*  `npm i swagger-ui-express`
+*  `npm i cors`
+*  `npm i -D nodemon`
 
 * Create a server.js file to define the Express server, and register the relevant middlewares.
 
